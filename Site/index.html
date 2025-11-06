@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Biblioteca Virtual</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="inicio">
+            <img id="logo" src="img/Logo.png" alt="">
+            <h1>UneVersus</h1>
+        </div>
+        <nav class="menu">
+            <a href="#">Início</a>
+            <a href="#">Livros</a>
+            <a href="#">Contato</a>
+        </nav>
+    </header>
+
+    <main class="produtos">
+        <div class="produto">
+            <h2>A Vida Invisível de Addie LaRue</h2>
+            <img src="img/addie.webp" alt="">
+            <p>"A Vida Invisível de Addie LaRue" é um best-seller de V.E. Schwab que se passa na França de 1714. Addie LaRue faz um pacto para ter vida eterna, mas com a condição de ser esquecida por todos que a conhecerem. Acompanhamos sua trajetória ao longo de mais de 300 anos, uma vida cheia de descobertas, dores, amores e arte, mas da qual apenas Addie se recorda <a href="#">saiba mais</a></p>
+        </div>
+        <div class="produto">
+            <h2>Jogos Vorazes</h2>
+            <img src="img/jv.webp" alt="">
+            <p>"Jogos Vorazes" é o primeiro livro da série de Suzanne Collins. A história se passa em um país dividido em doze distritos, comandado pela Capital. Como forma de demonstrar poder, a Capital promove os Jogos Vorazes, uma competição anual em que um garoto e uma garota de cada distrito são selecionados para lutar até a morte em uma arena. <a href="#">saiba mais</a></p>
+        </div>
+        <div class="produto">
+            <h2>O Príncipe Cruel</h2>
+            <img src="img/CruelPrince.webp" alt="O Príncipe Cruel">
+            <p>O Príncipe Cruel, escrito por Holly Black, é o primeiro livro da trilogia O Povo do Ar. A história segue Jude, uma garota mortal que vive no traiçoeiro reino das fadas, Elfhame, após a morte brutal de seus pais. Jude enfrenta desafios enquanto tenta se encaixar em um mundo que a despreza, repleto de intrigas e perigos. <a href="#">saiba mais</a></p>
+        </div>
+        <div class="produto">
+            <h2>O Peso do Pássaro Morto</h2>
+            <img src="img/p.webp" alt="">
+            <p>"O Peso do Pássaro Morto" é um romance de estreia da autora Aline Bei. A história acompanha a vida de uma mulher dos 8 aos 52 anos, abordando as singelezas cotidianas e as tragédias que persistem de geração em geração. O livro é denso e poético, escrito em versos. <a href="#">saiba mais</a></p>
+        </div>
+        <div class="produto">
+            <h2>As Vantagens de Ser Invisível</h2>
+            <img src="img/as-vantagens-de-ser-invisivel.jpg" alt="As Vantagens de Ser Invisíve">
+            <p>"As Vantagens de Ser Invisível", de Stephen Chbosky, é um romance que aborda temas como relacionamentos, autoestima e amizade. A história é contada através das cartas de Charlie, um adolescente introvertido que enfrenta desafios emocionais e sociais.<a href="#">saiba mais</a></p>
+        </div>
+        <div class="produto">
+            <h2>O Pequeno Príncipe</h2>
+            <img src="img/pequenoPrincipe.jpg" alt="O Pequeno Príncipe">
+            <p>Escrito por Antoine de Saint-Exupéry, "O Pequeno Príncipe" é uma fábula poética sobre amor, amizade e a importância das coisas simples da vida. <a href="#">saiba mais</a></p>
+        </div>
+        <div class="produto">
+            <h2>A Hora da Estrela</h2>
+            <img src="img/estrela.webp" alt="">
+            <p>"A Hora da Estrela" é um livro de Clarice Lispector que desafia a realidade e é considerado o mais surpreendente que ela escreveu. A narrativa entrelaça a vida de Macabéa, uma imigrante nordestina desajustada no Rio de Janeiro, com a história do autor do livro, Rodrigo S. M., e a reflexão sobre o próprio ato de escrever. O tom oscila entre compaixão, angústia e ironia, revelando a crueldade humana e a desigualdade social no Brasil. <a href="#">saiba mais</a></p>
+        </div>
+        <div class="produto">
+            <h2>Orgulho e Preconceito</h2>
+            <img src="img/O&P.webp" alt="Orgulho e Preconceito">
+            <p>Clássico de Jane Austen que conta a história de Elizabeth Bennet e suas experiências com amor, classe social e orgulho na Inglaterra do século XIX. <a href="#">saiba mais</a></p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Todos os direitos reservados</p>
+    </footer>
+
+    <script>
+        document.querySelectorAll(".produto").forEach(produto => {
+            const btn = document.createElement("button");
+            btn.textContent = "❤️ Favoritar";
+            produto.appendChild(btn);
+
+            btn.addEventListener("click", () => {
+                btn.classList.toggle("ativo");
+                btn.textContent = btn.classList.contains("ativo") ? "💔 Remover" : "❤️ Favoritar";
+            });
+        });
+
+    </script>
+</body>
+</html>
